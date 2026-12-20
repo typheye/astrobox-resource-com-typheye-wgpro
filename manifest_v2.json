@@ -1,0 +1,122 @@
+{
+  "item": {
+    "id": "com.typheye.wgpro",
+    "restype": "quick_app",
+    "name": "腕管Pro",
+    "description": "腕管Pro是继腕上管家开发的第二代产品，面向小米智能手表和手环，用以扩展系统功能，提升用户体验。",
+    "preview": [
+      "media/preview-01-screens.webp",
+      "media/preview-02-render.webp",
+      "media/preview-03-text-input.webp",
+      "media/preview-04-build.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Typheye",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "腕管Pro 官网",
+      "url": "https://wgpro.typheye.cn",
+      "icon": "globe"
+    },
+    {
+      "title": "开源地址",
+      "url": "https://github.com/typheye/wgpro",
+      "icon": "github-logo"
+    },
+    {
+      "title": "注册 Typheye 账户",
+      "url": "https://service.typheye.cn/site/user/center/register/",
+      "icon": "user-plus"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "3.26.12",
+      "file_name": "downloads/o65_redmi-watch-5_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmrw5xring": {
+      "version": "3.26.12",
+      "file_name": "downloads/o65m_redmi-watch-5-esim_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmrw6": {
+      "version": "3.26.12",
+      "file_name": "downloads/p65_redmi-watch-6_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb10": {
+      "version": "3.26.12",
+      "file_name": "downloads/o66cn_xiaomi-smart-band-10_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb10nfc": {
+      "version": "3.26.12",
+      "file_name": "downloads/o66nfc_xiaomi-smart-band-10-nfc_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb10p": {
+      "version": "3.26.12",
+      "file_name": "downloads/p67cn_xiaomi-smart-band-10-pro_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb11": {
+      "version": "3.26.12",
+      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb11nfc": {
+      "version": "3.26.12",
+      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb9": {
+      "version": "3.26.12",
+      "file_name": "downloads/n66cn_xiaomi-smart-band-9_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmb9p": {
+      "version": "3.26.12",
+      "file_name": "downloads/n67cn_xiaomi-smart-band-9-pro_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws3": {
+      "version": "3.26.12",
+      "file_name": "downloads/n62_xiaomi-watch-s3_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws4xring": {
+      "version": "3.26.12",
+      "file_name": "downloads/o62lte_xiaomi-watch-s4-esim_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws441": {
+      "version": "3.26.12",
+      "file_name": "downloads/o63_xiaomi-watch-s4-41mm_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws4": {
+      "version": "3.26.12",
+      "file_name": "downloads/o62_xiaomi-watch-s4_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws541": {
+      "version": "3.26.12",
+      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    },
+    "xmws5": {
+      "version": "3.26.12",
+      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12_20261207180000.rpk",
+      "versionCode": 2612070
+    }
+  },
+  "ext": {}
+}
