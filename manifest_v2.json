@@ -34,6 +34,21 @@
       "title": "注册 Typheye 账户",
       "url": "https://service.typheye.cn/site/user/center/register/",
       "icon": "user-plus"
+    },
+    {
+      "title": "安卓手机客户端",
+      "url": "https://www.typheye.cn/share/app/?uri=com.typheye.wgpro",
+      "icon": "download-simple"
+    },
+    {
+      "title": "官方TG频道",
+      "url": "https://t.me/wgpro_official",
+      "icon": "telegram-logo"
+    },
+    {
+      "title": "官方Q群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=NKgg8DhjpKIku3vHo5z5oIHlEbLRcbp7BVlyfcAXZfZdkzLk8U5FeCsQm9Uan%2FvX&busi_data=eyJncm91cENvZGUiOiIxMDM4NjQzODkwIiwidG9rZW4iOiJUeS91b3F5elBoTEo4SzZiWnFodVBPUWJCUUpIUUhkY08xQkIwMkJSWHZndTNFTWRhUzhnTFZRUjlkVmV4Y3FIIiwidWluIjoiMTYwNjU4MjU0MCJ9&data=UOPFKdNrFhBMjfc5_844EptZg-wAwt_7RH0slQ2w2uORhZMB2GvgtqMa7T3LzwtlJEe2Du_3GBtGaNWdC0wQqQ&svctype=4&tempid=h5_group_info",
+      "icon": "link-simple"
     }
   ],
   "downloads": {
