@@ -53,85 +53,91 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.26.12",
-      "file_name": "downloads/o65_redmi-watch-5_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o65_redmi-watch-5_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmrw5xring": {
-      "version": "3.26.12",
-      "file_name": "downloads/o65m_redmi-watch-5-esim_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o65m_redmi-watch-5-esim_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmrw6": {
-      "version": "3.26.12",
-      "file_name": "downloads/p65_redmi-watch-6_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/p65_redmi-watch-6_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb10": {
-      "version": "3.26.12",
-      "file_name": "downloads/o66cn_xiaomi-smart-band-10_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o66cn_xiaomi-smart-band-10_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb10nfc": {
-      "version": "3.26.12",
-      "file_name": "downloads/o66nfc_xiaomi-smart-band-10-nfc_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o66nfc_xiaomi-smart-band-10-nfc_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb10p": {
-      "version": "3.26.12",
-      "file_name": "downloads/p67cn_xiaomi-smart-band-10-pro_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/p67cn_xiaomi-smart-band-10-pro_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb11": {
-      "version": "3.26.12",
-      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb11nfc": {
-      "version": "3.26.12",
-      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/q66cn_xiaomi-smart-band-11_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb9": {
-      "version": "3.26.12",
-      "file_name": "downloads/n66cn_xiaomi-smart-band-9_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/n66cn_xiaomi-smart-band-9_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmb9p": {
-      "version": "3.26.12",
-      "file_name": "downloads/n67cn_xiaomi-smart-band-9-pro_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/n67cn_xiaomi-smart-band-9-pro_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws3": {
-      "version": "3.26.12",
-      "file_name": "downloads/n62_xiaomi-watch-s3_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/n62_xiaomi-watch-s3_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws4xring": {
-      "version": "3.26.12",
-      "file_name": "downloads/o62lte_xiaomi-watch-s4-esim_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o62lte_xiaomi-watch-s4-esim_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws441": {
-      "version": "3.26.12",
-      "file_name": "downloads/o63_xiaomi-watch-s4-41mm_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o63_xiaomi-watch-s4-41mm_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws4": {
-      "version": "3.26.12",
-      "file_name": "downloads/o62_xiaomi-watch-s4_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/o62_xiaomi-watch-s4_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws541": {
-      "version": "3.26.12",
-      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     },
     "xmws5": {
-      "version": "3.26.12",
-      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12_20261207180000.rpk",
-      "versionCode": 2612070
+      "version": "3.26.12.Patch1",
+      "file_name": "downloads/p62_xiaomi-watch-s5_3.26.12.Patch1_20261223113819.rpk",
+      "versionCode": 2612230
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "3.26.12.Patch1",
+      "strategy": "prompt",
+      "reason": "修复了严重Bug"
+    }
+  }
 }
